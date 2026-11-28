@@ -12,7 +12,11 @@
 
   <!-- style.css -->
   <link rel="stylesheet" href="style.css">
+
+  <!-- huh -->
+  <audio id="clickSound" src="gambare/huhh.mp3"></audio>
 </head>
+
 <body>
 
   <!-- header -->
@@ -22,21 +26,22 @@
       <ul class="nav-menu">
         <li><a href="#hero">Beranda</a></li>
         <li><a href="#about">Tentang Saya</a></li>
+        <li><a href="#project">Project</a></li>
         <li><a href="#skill">Skill</a></li>
         <li><a href="#kontak">Kontak</a></li>
       </ul>
     </nav>
+        <button id="tema-toggle" type="button">🌙 Dark</button>
   </header>
 
   <main>
 
     <!-- hero section -->
     <section id="hero" class="hero">
-      <img src="gambare/fc0972e926384264cbbc65e3241c6249.jpg" alt="Foto profil Nama Anda" class="hero-img" width="200" height="200">
+      <img src="gambare/Neo.png" alt="Foto profil Nama Anda" class="hero-img" width="200" height="200">
       <div class="hero-text">
         <h2>Abdhi Wisesa Gesang Utomo</h2>
         <p>Doakan saya biar sembuh dari vibecoding</p>
-        <a href="#kontak" class="btn">Kontak saya</a>
       </div>
     </section>
 
@@ -44,8 +49,30 @@
     <section id="about" class="section">
       <h2 class="section-title">Tentang Saya</h2>
       <p>
-        Hola amigos, saya adalah Mahasigma UIN Syarif Hidayatullah Jakarta. saya ingin jadi programmer handal.
+        Halo, saya adalah peserta Hitlab bagian webdev yang Penasaran dan ingin belajar
+        dari nol bagaimana cara membuat sebuah web
       </p>
+    </section>
+
+    <section id="project">
+      <h2>Project</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Web</h3>
+          <p>Web HTML</p>
+          <a href="#">Lihat</a>
+        </div>
+        <div class="card">
+          <h3>Aplikasi</h3>
+          <p>Aplikasi E-commerce</p>
+          <a href="#">Lihat</a>
+        </div>
+        <div class="card">
+          <h3>GameJam</h3>
+          <p>Submission GameJam</p>
+          <a href="#">Lihat</a>
+        </div>
+      </div>
     </section>
 
     <!-- TABEL SKILL -->
@@ -86,6 +113,11 @@
       </div>
     </section>
 
+    <a href="#" onclick="
+    document.getElementById('clickSound').play();
+    document.body.style.backgroundImage = 'url(\'gambare/huh.jpg\')';
+    return false;">huh??????</a>
+
     <!-- FORM KONTAK -->
     <section id="kontak" class="section">
       <h2 class="section-title">Hubungi Saya</h2>
@@ -104,14 +136,17 @@
         </div>
         <button type="submit" class="btn">Submit</button>
       </form>
+            <p id="pesan-konfirmasi"></p>
     </section>
 
   </main>
 
   <!-- FOOTER -->
   <footer class="site-footer">
-    <p>Hai</p>
+    <p>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAHHHHHHHHHHHHHHHHHHHH</p>
   </footer>
 
+<!-- java -->
+<script src="script.js"></script>
 </body>
 </html>
